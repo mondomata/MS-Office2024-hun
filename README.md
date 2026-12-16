@@ -44,7 +44,7 @@ Magyar MS Office Windows 10, 11-re.
 href="https://c2rsetup.officeapps.live.com/c2r/download.aspx?productreleaseID=O365AppsBasicRetail&platform=x64&language=hu-hu&version=O16GA"> 👉 letöltés a Microsofttól</a>
  
 
-* Telepítés menete egyezik az előzővel.<tt>(itt is töröld a meglévő MS Office-t, ha van)</tt> Képernyőképek:
+* Telepítés menete egyezik az előzővel.<tt>(itt is töröld a meglévő MS Office-t, ha van)</tt>
 
 
 <hr>
