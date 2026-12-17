@@ -1,9 +1,8 @@
 
 # MS Office 
 
-## Office 2024 Home (hun) és 
-## O365 Basic (hun,2026) verzió 
-*(2 telepítő + aktivátor)*
+## Office 2024 Home és O365 Basic 2026 verzió 
+*(2 magyar nyelvű MS Office telepítő + aktivátor)*
 
 > [!Warning]
 > ☝️<tt>Ha van már telepítve MS Office-od, azt töröld először a
@@ -21,7 +20,7 @@
 
 Magyar MS Office Windows 10, 11-re.
 
- ## ⬇️ 🇭🇺 Office 2024 Home <sup>(Otthoni verzió)</sup>
+ ## 1. ⬇️ 🇭🇺 Office 2024 Home <sup>(Otthoni verzió)</sup>
 <img width="200" height="130" alt="OfficeHome" src="https://github.com/user-attachments/assets/fb2e9f86-3de7-45df-a816-134889a82b05" />
 
 * **👉 Letöltés**: spéci ⬇<a href="https://github.com/mondomata/MS-Office2024-HUNGARIAN/raw/refs/heads/main/OfficeSetup.exe" download="true" title="a letöltési link github.com címre mutat, tartalék letöltési cím (eredeti MS szerver): https://c2rsetup.officeapps.live.com/c2r/download.aspx?ProductreleaseID=Home2024Retail&platform=x64&language=hu-hu&version=O16GA">OfficeSetup.exe</a>❤️
@@ -35,7 +34,7 @@ Magyar MS Office Windows 10, 11-re.
 
 <hr>
 
-## 🎆 O365 Basic - a legújabb Office 🎇 <sup>'<tt>26.08.28</tt>-tól</sup>
+## 2. 🎆 O365 Basic - a legújabb Office 🎇 <sup>'<tt>26.08.28</tt>-tól</sup>
 <img width="200" height="100" alt="image" src="https://github.com/user-attachments/assets/dbcb5e8a-e85d-4c25-889e-e9761c8ecc62" />
 <img width="200" height="100" alt="image" src="https://github.com/user-attachments/assets/f3c8d5b8-c1c5-4080-888b-2f622278984f" />
 
