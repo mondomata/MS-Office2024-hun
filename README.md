@@ -5,8 +5,8 @@
 *(2 magyar nyelvű MS Office telepítő + aktivátor)*
 
 > [!Warning]
-> ☝️<tt>Ha van már telepítve MS Office-od, azt töröld először a
-> Gépház(Beállítások) - Alkalmazások / Telepített  alkalmazások helyen, másképpen nem lehet új Office-t telepíteni.</tt>
+> **☝️Ha van már telepítve MS Office-od, azt töröld először a
+> Gépház(Beállítások) - Alkalmazások / Telepített  alkalmazások helyen, másképpen nem lehet új Office-t telepíteni.**
 
 
 ✅ = 1 klikk install,
