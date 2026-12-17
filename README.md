@@ -6,7 +6,7 @@
 
 > [!Warning]
 > ☝️<tt>Ha van már telepítve MS Office-od, azt töröld először a
-> Gépház(Beállítások) - Alkalmazások / Telepített  alkalmazások helyen.</tt>
+> Gépház(Beállítások) - Alkalmazások / Telepített  alkalmazások helyen, másképpen nem lehet új Office-t telepíteni.</tt>
 
 
 ✅ = 1 klikk install,
