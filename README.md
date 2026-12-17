@@ -34,7 +34,7 @@ Magyar MS Office Windows 10, 11-re.
 
 <hr>
 
-## 2. 🎆 O365 Basic - a legújabb Office 🎇 <sup>'<tt>26.08.28</tt>-tól</sup>
+## 2. 🎆 O365 Basic - a legújabb Office 🎇 <sup>'<tt>26.08.28-tól</tt></sup>
 <img width="200" height="100" alt="image" src="https://github.com/user-attachments/assets/dbcb5e8a-e85d-4c25-889e-e9761c8ecc62" />
 <img width="200" height="100" alt="image" src="https://github.com/user-attachments/assets/f3c8d5b8-c1c5-4080-888b-2f622278984f" />
 
